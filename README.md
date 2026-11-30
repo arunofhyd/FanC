@@ -155,7 +155,7 @@ We extend our deep gratitude to ProducerGuy for open-sourcing the Apple Silicon 
 
 **Arun Thomas**
 - GitHub: [@arunofhyd](https://github.com/arunofhyd)
-- Email: [arunthomas04042001@gmail.com](mailto:arunthomas04042001@gmail.com)
+- Email: [arunthomashyd@gmail.com](mailto:arunthomashyd@gmail.com)
 
 ---
 

@@ -174,7 +174,7 @@ struct AboutContentView: View {
             HStack(spacing: 12) {
                 // Contact Button
                 Button {
-                    let mailURL = URL(string: "mailto:arunthomas04042001@gmail.com?subject=FanC%20Feedback")!
+                    let mailURL = URL(string: "mailto:arunthomashyd@gmail.com?subject=FanC%20Feedback")!
                     NSWorkspace.shared.open(mailURL)
                 } label: {
                     Text("Contact")
